@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html data-theme="light" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./javascript.js" defer></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="animated-bg">
+      <!-- Horizontal travelers -->
+      <div class="travel-horizontal ani-cir-blue"></div>
+      <div class="travel-horizontal ani-cir-purple"></div>
+      <div class="travel-horizontal ani-cir-pink"></div>
+
+      <!-- Diagonal floaters -->
+      <div class="travel-diagonal ani-cir-orange"></div>
+      <div class="travel-diagonal ani-cir-skyblue"></div>
+      <div class="travel-diagonal ani-cir-green"></div>
+    </div>
+
+    <header>
+      <div id="profile">
+        <img src="./images/Deepu_Gowda.jpg" alt="My Photo" class="glow-border" />
+        <div
+          style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 10px"
+        >
+          <div class="header-text">
+            <p class="name-title">Deepu Gowda</p>
+            <p class="desc-title">
+              Senior Technical Writer | openAPI | Doc as Code
+            </p>
+          </div>
+        </div>
+      </div>
+      <div id="hamburger" onclick="toggleSidebar()">☰</div>
+      <div
+        class="dark-toggle"
+        onclick="toggleDarkMode()"
+        aria-label="Toggle Dark Mode"
+        tabindex="0"
+      >
+        🌙
+      </div>
+      <div class="home-refresh-button" onclick="reloadPage()">🏠</div>
+    </header>
+    <nav id="sidebar" role="navigation" aria-label="Main Sidebar">
+      <a href="#summary" aria-label="Go to Summary">Summary</a>
+      <a href="#core-skills" aria-label="Go to Core Skills">Core Skills</a>
+      <a href="#experience" aria-label="Go to Work Experience"
+        >Work Experience</a
+      >
+      <a href="#tools" aria-label="Tools Knowledge">Tools Knowledge</a>
+      <a href="#awards" aria-label="Go to Awards">Awards</a>
+      <a href="#Work-samples" aria-label="Go to Work-samples">Work Samples</a>
+      <a href="#why_me" aria-label="Go to why_me">Why me</a>
+      <a href="#education" aria-label="Go to Education Details"
+        >Education Details</a
+      >
+      <a href="#personal" aria-label="Go to Personal Info">Personal Info</a>
+    </nav>
+
+    <main>
+      <section
+        id="summary"
+        style="
+          /* background-color: #fefefe; */
+          /* background-color: #cdf1e6a8; */
+          /* background: linear-gradient(to bottom right, #cee3f7, #66a6ff); */
+          padding: 20px;
+          border-radius: 8px;
+          box-shadow: 2px 2px 2px 2px #888888;
+        "
+        class="work-exp-card-bg"
+      >
+        <h2 style="padding-top: 60px">Summary</h2>
+        <p class="summary-text">
+          Detail-oriented and versatile Technical Writer with over
+          <b>12.8 years</b> of experience producing high-quality documentation
+          across <b>fintech, automotive, wind energy</b>, and
+          <b>heavy engineering</b> domains. Expertise in
+          <b
+            >opeAPI documentation, dynamic web-based portals, technical manuals,
+            multimedia content</b
+          >, and <b>cross-functional collaboration</b>. Proven ability to lead
+          teams, manage international clients, and deliver user-centric content
+          on time.
+        </p>
+      </section>
+
+      <section id="core-skills" class="core-skill-card-bg">
+        <h2 style="text-align: left; margin-bottom: 30px">Core Skills</h2>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+          "
+        >
+          <!-- Core Skill 1: Writing & Communication -->
+          <div class="skill-card core-skill-card-one">
+            <i
+              class="fas fa-pencil-alt"
+              style="font-size: 20px; color: #171717; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Writing & Communication</h3>
+            <p style="color: #333">
+              Clear and effective communication for documentation
+            </p>
+          </div>
+
+          <!-- Core Skill 2: Content Development -->
+          <div class="skill-card core-skill-card-two">
+            <i
+              class="fas fa-book-open"
+              style="font-size: 20px; color: #ec407a; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Content Development</h3>
+            <p style="color: #333">
+              Ensuring clarity, consistency, and value in every piece of
+              communication across different platforms
+            </p>
+          </div>
+
+          <!-- Core Skill 3: API Documentation -->
+          <div class="skill-card core-skill-card-three">
+            <i
+              class="fas fa-cogs"
+              style="font-size: 20px; color: #7e57c2; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">API Documentation</h3>
+            <p style="color: #333">
+              Providing clear, user-friendly guides, examples, and references
+              that enable seamless integration for developers.
+            </p>
+          </div>
+
+          <!-- Core Skill 4: Docs-as-Code -->
+          <div class="skill-card core-skill-card-one">
+            <i
+              class="fas fa-code"
+              style="font-size: 20px; color: #ab47bc; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Docs-as-Code</h3>
+            <p style="color: #333">
+              Using Docusarus, Markdown and version control for documentation
+            </p>
+          </div>
+
+          <!-- Core Skill 5: CI/CD Tools -->
+          <div class="skill-card core-skill-card-two">
+            <i
+              class="fab fa-gitlab"
+              style="font-size: 20px; color: #03a9f4; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">CI/CD Tools</h3>
+            <p style="color: #333">
+              GitLab, GitHub Actions, and Continuous Integration/Delivery
+            </p>
+          </div>
+
+          <!-- Core Skill 6: Technical Proficiency -->
+          <div class="skill-card core-skill-card-one">
+            <i
+              class="fas fa-laptop-code"
+              style="font-size: 20px; color: #a20cd8; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Technical Proficiency</h3>
+            <p style="color: #333">
+              Proficient in technical tools and programming languages
+            </p>
+          </div>
+
+          <!-- Core Skill 7: Multimedia & Visual Communication -->
+          <div class="skill-card core-skill-card-two">
+            <i
+              class="fas fa-image"
+              style="font-size: 20px; color: #ec407a; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">
+              Multimedia & Visual Communication
+            </h3>
+            <p style="color: #333">
+              Creating visual content to enhance communication
+            </p>
+          </div>
+
+          <!-- Core Skill 8: Static Site Generators -->
+          <div class="skill-card core-skill-card-three">
+            <i
+              class="fas fa-cogs"
+              style="font-size: 20px; color: #7e57c2; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Static Site Generators</h3>
+            <p style="color: #333">
+              Building fast and optimized websites using tools like Jekyll,
+              Hugo, etc.
+            </p>
+          </div>
+
+          <!-- Core Skill 9: Project Management -->
+          <div class="skill-card core-skill-card-one">
+            <i
+              class="fas fa-tasks"
+              style="font-size: 20px; color: #f9f8fa; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Project Management</h3>
+            <p style="color: #333">
+              Planning and executing documentation projects effectively
+            </p>
+          </div>
+
+          <!-- Core Skill 10: Collaborating with Cross-functional Teams -->
+          <div class="skill-card core-skill-card-two">
+            <i
+              class="fas fa-users"
+              style="font-size: 20px; color: #fb4e4e9d; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">
+              Collaborating with Cross-functional Teams
+            </h3>
+            <p style="color: #333">
+              Working with developers, product managers, and other teams
+            </p>
+          </div>
+
+          <!-- Core Skill 11: Problem Solving -->
+          <div class="skill-card core-skill-card-one">
+            <i
+              class="fas fa-lightbulb"
+              style="font-size: 20px; color: #383937; margin-bottom: 10px"
+            ></i>
+            <h3 style="margin-bottom: 10px">Problem Solving</h3>
+            <p style="color: #333">
+              Identifying and solving challenges in documentation and workflows
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="work-exp-card-bg">
+        <h2>Work Experience</h2>
+        <p class="sub-title">Perfios Software Solutions</p>
+        <p class="proj-duration">
+          Duration <span class="fa fa-calendar"></span> April-2023 - present
+        </p>
+        <ul class="para-text ul-section-border">
+          <li>
+            Develop and maintain <b>Product Journey</b> documentation for
+            <b>banking products</b>, ensuring alignment with UX best practices
+            and regulatory standards.
+          </li>
+          <li>
+            Create comprehensive <b>API documentation</b> using
+            <b>Swagger Editoran and Redocly</b> streamlining integration
+            processes for internal and external developers.
+          </li>
+          <li>
+            Build and manage <b>web-based documentation</b> portals using
+            <b>Docusaurus and Markdown</b>, enhancing content scalability and
+            accessibility.
+          </li>
+          <li>
+            Produce high-quality <b>product videos</b> to support training,
+            onboarding, and product demonstrations.
+          </li>
+          <li>
+            Collaborate closely with developers and product teams to extract
+            technical insights and translate them into clear, user-friendly
+            documentation.
+          </li>
+          <li>
+            Use <b>GitLab</b> for task tracking, version control, and team
+            collaboration, ensuring consistent progress and agile alignment.
+          </li>
+          <li>
+            Participate in <b>Scrum</b> ceremonies (daily stand-ups, sprint
+            planning, reviews) to support effective sprint execution and team
+            coordination.
+          </li>
+          <li>
+            Assist frontend developers with <b>HTML, CSS,</b> and
+            <b>JavaScript</b> to enable quick prototyping and support UI
+            development.
+          </li>
+        </ul>
+        <p class="sub-title">Accion Labs</p>
+        <p class="proj-duration">
+          Duration <span class="fa fa-calendar"></span> Apr 2023- Mar 2024
+        </p>
+        <ul class="para-text ul-section-border">
+          <li>
+            During my tenure at Accion Labs, i was <b>deputed</b> to
+            <b>Perfios Software Solutions</b> as a consultant. Therefore, kindly
+            refer to the Perfios Software Solutions section for more detailed
+            information.
+          </li>
+        </ul>
+        <p class="sub-title">Atlas Copco</p>
+        <p class="proj-duration">
+          Duration <span class="fa fa-calendar"></span> Mar 2019 – Apr 2023
+        </p>
+        <ul class="para-text ul-section-border">
+          <li>
+            Developed and maintained comprehensive
+            <b>Instruction Manuals</b> using <b>Oxygen XML Editor</b>, adhering
+            to global documentation standards and ensuring consistency across
+            deliverables.
+          </li>
+          <li>
+            Created and revised <b>technical illustrations</b> to align with
+            evolving product specifications and enhance user understanding.
+          </li>
+          <li>
+            Collaborated with <b>cross-functional</b> teams to ensure timely and
+            high-quality documentation delivery, meeting both internal and
+            client expectations.
+          </li>
+          <li>
+            <b>Led</b> the creation and updates of
+            <b>product information brochures team</b>, ensuring accuracy,
+            branding alignment, and technical clarity.
+          </li>
+          <li>
+            Acted as the Project Coordinator for the Sweden team, overseeing
+            project timelines, facilitating team communication, and ensuring
+            successful milestone completion.
+          </li>
+        </ul>
+        <p class="sub-title">L&T Technology Services</p>
+        <p class="proj-duration">
+          Duration <span class="fa fa-calendar"></span> Nov 2013 – Feb 2019
+        </p>
+        <ul class="para-text ul-section-border">
+          <li>
+            Worked across four key domains:
+            <b>automotive, wind energy, heavy engineering, and oil & gas</b>,
+            delivering domain-specific technical content.
+          </li>
+          <li>
+            Analyzed Engineering and <b>Block Changes</b> from the design team
+            and prepared accurate documentation markups.
+          </li>
+          <li>
+            Created and updated
+            <b
+              >operation and maintenance manuals, user guides, and parts
+              manuals</b
+            >
+            to reflect product updates and design changes.
+          </li>
+          <li>
+            Developed clear and precise
+            <b>assembly and disassembly procedures</b>, improving serviceability
+            and reducing downtime.
+          </li>
+          <li>
+            Conducted <b>weekly meetings</b> with clients to gather
+            requirements, review documentation progress, and align expectations.
+          </li>
+          <li>
+            Collaborated with
+            <b>Technical Publication teams in Europe and the US</b>
+            to ensure global consistency and timely delivery.
+          </li>
+          <li>
+            Led a team of
+            <b>15 including technical writers and illustrators</b>, overseeing
+            content quality, task allocation, and project timelines.
+          </li>
+        </ul>
+        <p class="sub-title">Quest Informatics</p>
+        <p class="proj-duration">
+          Duration <span class="fa fa-calendar"></span> Sep 2011 – Aug 2013
+        </p>
+        <ul class="para-text">
+          <li>
+            Developed and maintained <b>electronic parts catalogues</b> for
+            <b>Volvo and Mack Trucks</b>, ensuring technical accuracy and
+            up-to-date product information.
+          </li>
+          <li>
+            Utilized tools such as <b>KOLA and GLOPPS</b> to analyze part
+            variants, identify discrepancies, and correct catalog errors.
+          </li>
+          <li>
+            Updated the <b>SAP application</b> to reflect engineering and
+            configuration changes, ensuring consistency across systems and
+            documentation.
+          </li>
+        </ul>
+      </section>
+
+      <section id="tools" class="core-skill-card-bg">
+        <h2>Tools / Software Knowledge</h2>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+          "
+        >
+          <div class="skill-card tool-card-one">
+            <strong>openAPI Doc</strong><br />
+            <p>To define and document APIs in a standardized way.</p>
+          </div>
+
+          <div class="skill-card tool-card-two">
+            <strong>Swagger</strong><br />
+            <p>
+              Its ecosystem of tools that can be used to develop, document, and
+              test APIs.
+            </p>
+          </div>
+
+          <div class="skill-card tool-card-one">
+            <strong>Redocly</strong><br />
+            <p>
+              Comprehensive platform designed to streamline the RESTful API.
+            </p>
+          </div>
+
+          <div class="skill-card tool-card-two">
+            <strong>Postman</strong><br />
+            <p>
+              Simplify the process of interacting with APIs, making it easier to
+              send requests, receive responses,
+            </p>
+          </div>
+
+          <div class="skill-card tool-card-one">
+            <strong>Markdown</strong><br />
+            <p>Lightweight markup language used for writing documentation</p>
+          </div>
+
+          <div class="skill-card tool-card-two">
+            <strong>Docusaurus</strong><br />
+            <p>
+              open-source static site generator designed to build doc websites.
+            </p>
+          </div>
+
+          <div class="skill-card tool-card-one">
+            <strong>GitLab & GitHub</strong><br />
+            <p>Web-based Git repository for CI/CD and version controlling</p>
+          </div>
+
+          <div class="skill-card tool-card-two">
+            <strong>HTML & CSS</strong><br />
+            <p>
+              Foundation of any webpage and needs to be used in combination with
+              CSS (for styling)
+            </p>
+          </div>
+
+          <div class="skill-card tool-card-one">
+            <strong>javsScript (learning)</strong><br />
+            <p>
+              Widely-used programming language primarily used for creating
+              interactive.
+            </p>
+          </div>
+          <div class="skill-card tool-card-two">
+            <strong>JIRA</strong><br />
+            <p>Project management and issue-tracking tool.</p>
+          </div>
+
+          <div class="skill-card tool-card-one">
+            <strong>SDL tridion Doc</strong><br />
+            <p>
+              Its CMS, which allows organizations to create, manage, and deliver
+              content.
+            </p>
+          </div>
+          <div class="skill-card tool-card-two">
+            <strong>Windchill</strong><br />
+            <p>
+              It is designed to help organizations manage the entire lifecycle
+              of a product.
+            </p>
+          </div>
+          <div class="skill-card tool-card-one">
+            <strong>Illustration & Design</strong><br />
+            <p>
+              Illustrator, CreoIllustrator, Figma, IsoDraw, Premiere Pro &
+              PhotoShop
+            </p>
+          </div>
+          <div class="skill-card tool-card-two">
+            <strong>Authoring</strong><br />
+            <p>
+              XMetaL, FrameMaker, InDesign, MS Word, RoboHelp, MS Access, DITA
+              and LinkOne
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="awards" class="work-exp-card-bg">
+        <h2>Awards</h2>
+        <p class="para-text">
+          🏆 Best Team Award – L&T Technology Services<br />🏆 Employee of the
+          Year – for leading a 15-member team at L&T Technology Services<br />
+        </p>
+      </section>
+
+      <section
+        id="Work-samples"
+        class="core-skill-card-bg"
+        style="box-shadow: 2px 2px 2px 2px #03030376"
+      >
+        <h2>Work Samples</h2>
+        <div class="work-sample-grid">
+          <!-- Work Sample 1: OpenAPI Docs -->
+          <div class="work-sample-card openapi bg-one">
+            <i class="fas fa-file-alt"></i>
+            <h3>OpenAPI Documentation</h3>
+            <p>
+              You can view the openAPI documentation, which consist of all the
+              major parameters required of openAPI doc creation.
+            </p>
+            <!-- <a href="./openapi.html" target="_blank">View Sample</a> -->
+            <a
+              href="https://deepudgowda.github.io/openAPI_document/"
+              target="_blank"
+              >View Details</a
+            >
+          </div>
+
+          <!-- Work Sample 2: Dynamic Docs -->
+          <div class="work-sample-card dynamic-docs bg-two">
+            <i class="fas fa-code"></i>
+            <h3>Docusaurus Documentation</h3>
+            <p>
+              You can view the sample documentation created using Docusaurus,
+              which is a static site generator for building a document.
+            </p>
+            <a
+              href="https://deepudgowda.github.io/UX-UI_Docusaurus_doc/docs/intro"
+              target="_blank"
+              >View Details</a
+            >
+          </div>
+
+          <!-- Work Sample 3: SOP -->
+          <!-- <div class="work-sample-card sop bg-one">
+            <i class="fas fa-file-pdf"></i>
+            <h3>Standard Operating Procedures (SOP)</h3>
+            <p>
+              A comprehensive SOP document for process management and internal
+              guidelines.
+            </p>
+            <a href="sop-doc.pdf" target="_blank">View SOP</a>
+          </div> -->
+
+          <!-- Work Sample 4: Video -->
+          <div class="work-sample-card video bg-two">
+            <i class="fas fa-video"></i>
+            <h3>Product Video</h3>
+            <p>
+              You can view product video showcasing key features of a loan
+              application process. The video is designed to highlight the user
+              journey.
+            </p>
+            <a href="./images/Loan_journey.mp4" target="_blank">View Details</a>
+          </div>
+
+          <!-- Work Sample 5: UX/UI Design -->
+          <div class="work-sample-card ux-ui bg-one">
+            <i class="fas fa-code"></i>
+            <h3>MkDoc Documentation</h3>
+            <p>
+              You can view the sample documentation created using MkDoc, which
+              is a static site generator for building a document.
+            </p>
+            <a
+              href="https://deepudgowda.github.io/UI_Doc_MkDoc/"
+              target="_blank"
+              >View Details</a
+            >
+          </div>
+
+          <!-- Work Sample 5: work-flow Design -->
+          <!-- <div class="work-sample-card flow-chart bg-two">
+            <i class="fas fa-palette"></i>
+            <h3>Work-flow</h3>
+            <p>
+              UI/UX designs for a fintech application, including wireframes and
+              prototypes.
+            </p>
+            <a
+              href="https://deepudgowda.github.io/UI_Doc_MkDoc/"
+              target="_blank"
+              >View Flow-chart</a
+            >
+          </div> -->
+        </div>
+      </section>
+
+      <section
+        id="why_me"
+        class="core-skill-card-bg"
+        style="box-shadow: 2px 2px 2px 2px #03030376"
+      >
+        <h2>Why me?</h2>
+        <div class="work-sample-grid">
+          <!-- Work Sample 1: OpenAPI Docs -->
+          <div class="about-card core-skill-card-one">
+            <!-- <i class="fas fa-file-alt"></i> -->
+            <h3>Importance of Documentation</h3>
+            <p style="text-align: justify">
+              In the fast-paced Software-as-a-Service (SaaS) industry,
+              <b>a great product is only half the battle.</b> The other half is
+              ensuring customers can <b>understand, adopt, and extract</b>
+              maximum value from it. This is where
+              <b>technical documentation</b> becomes a cornerstone of success.
+              It is not a mere cost center or an afterthought; it is a powerful
+              document for <b>growth, efficiency, and customer satisfaction</b>.
+            </p>
+            <p>
+              <img
+                src="./images/product-list.jpeg"
+                alt="product"
+                class="product-image"
+              />
+            </p>
+          </div>
+
+          <div class="about-card core-skill-card-three">
+            <!-- <i class="fas fa-file-alt"></i> -->
+            <h3>As a technical writer</h3>
+            <p style="text-align: justify">
+              My mission is to make <b>technology understandable</b>. As a
+              technical writer, I <b>transform</b> complex technical information
+              into
+              <b>
+                clear, accessible content that empowers users and drives product
+                success
+              </b>
+              . I bridge the gap between the product and the user, ensuring
+              clarity and enabling successful outcomes.
+              <b>I design and write clear, user-focused documentation</b> that
+              turns complex products into intuitive, easy-to-use experiences.
+              <br />
+              <br />
+              <b>Additional skills:</b> I am enhancing my technical skills with
+              experience in <b>HTML, CSS,</b> and <b>JavaScript</b>, and I am
+              currently learning <b>Python</b>. This knowledge allows me to
+              <b>improve documentation</b>
+              and better understand how the Software Development Life Cycle
+              (SDLC) applies to real-world projects.
+            </p>
+            <p>
+              <img
+                src="./images/developer-image.jpeg"
+                alt="developer"
+                class="product-image"
+              />
+            </p>
+          </div>
+
+          <div class="about-card core-skill-card-one">
+            <!-- <i class="fas fa-file-alt"></i> -->
+            <h3><strike>Experience</strike> / Rich experience</h3>
+
+            <p style="text-align: justify">
+              With over <b>12.8 years of experience</b>, I don't just write
+              documentation—I build <b>strategic assets</b> that enhance
+              <b>product value</b>, and accessible documentation for both
+              <b>software</b> and <b>hardware products</b>. My experience isn't
+              just in writing; it's in managing the entire
+              <b>documentation lifecycle, leading teams, problem solving</b> and
+              <b>decision making</b>. My ability to quickly
+              <b>master new technologies</b>
+              allows me to not only document a product but to actively
+              <b>contribute to its improvement</b>.
+            </p>
+            <p>
+              <img
+                src="./images/why_me.jpeg"
+                alt="project manager"
+                class="product-image"
+              />
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="core-skill-card-bg">
+        <h2>Education Details</h2>
+        <table class="edu-table styled-table">
+          <thead>
+            <tr>
+              <th>Qualification</th>
+              <th>Institution</th>
+              <th>Board</th>
+              <th>Year</th>
+              <th>Percentage</th>
+            </tr>
+          </thead>
+          <tbody class="edu-text">
+            <tr>
+              <td style="width: 30%">BE in Mechanical Engineering</td>
+              <td style="width: 15%">GEC, Ramanagra</td>
+              <td style="width: 15%">VTU</td>
+              <td style="width: 15%">2008–2011</td>
+              <td style="width: 15%">65%</td>
+            </tr>
+            <tr>
+              <td>Diploma in Mechanical Engineering</td>
+              <td>GPT, Kushalnagara</td>
+              <td>DTE</td>
+              <td>2005–2008</td>
+              <td>66%</td>
+            </tr>
+            <tr>
+              <td>SSLC</td>
+              <td>DVSK, Kanagal</td>
+              <td>KSEEB</td>
+              <td>1995–2005</td>
+              <td>75%</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section
+        id="personal"
+        class="work-exp-card-bg"
+        style="box-shadow: 2px 2px 2px 2px #888888"
+      >
+        <h2 style="text-align: left; margin-bottom: 40px; color: #333">
+          Personal Info
+        </h2>
+
+        <div
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+          "
+        >
+          <!-- Date of Birth -->
+          <div
+            class="dob-card"
+            onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 20px rgba(0, 0, 0, 0.2)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)';"
+          >
+            <div style="text-align: center">
+              <i class="fas fa-birthday-cake" style="font-size: 30px"></i>
+              <!-- <h3 style="margin-top: 10px;">01-06-1989</h3> -->
+              <p style="font-size: 10px">01-06-1989</p>
+            </div>
+          </div>
+
+          <!-- Languages -->
+          <div
+            class="card-lang"
+            onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 20px rgba(0, 0, 0, 0.2)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)';"
+          >
+            <div style="text-align: center">
+              <i class="fas fa-comment-dots" style="font-size: 30px"></i>
+              <p style="font-size: 10px">English, Kannada, Hindi, Telugu</p>
+            </div>
+          </div>
+
+          <!-- Marital Status -->
+          <div
+            class="card-marriage"
+            onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 20px rgba(0, 0, 0, 0.2)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)';"
+          >
+            <div style="text-align: center">
+              <i class="fas fa-heart" style="font-size: 30px"></i>
+              <p style="font-size: 10px">Married</p>
+            </div>
+          </div>
+
+          <!-- Hobbies -->
+          <div
+            class="card-hobbies"
+            onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 20px rgba(0, 0, 0, 0.2)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)';"
+          >
+            <div style="text-align: center">
+              <i class="fas fa-futbol" style="font-size: 30px"></i>
+              <p style="font-size: 10px">
+                Tech Exploration, Sports, Reading, Cooking, Travelling
+              </p>
+            </div>
+          </div>
+
+          <!-- Current Address -->
+          <div
+            class="card-cur-address"
+            onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 20px rgba(0, 0, 0, 0.2)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)';"
+          >
+            <div style="text-align: center">
+              <i class="fas fa-home" style="font-size: 30px"></i>
+              <p style="font-size: 10px">#325/336, Begur, Bangalore - 560068</p>
+            </div>
+          </div>
+
+          <!-- Permanent Address -->
+          <div
+            class="card-per-address"
+            onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 20px rgba(0, 0, 0, 0.2)';"
+            onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)';"
+          >
+            <div style="text-align: center">
+              <i class="fas fa-map-marker-alt" style="font-size: 30px"></i>
+              <p style="font-size: 10px">
+                Kanagal (P&V), Haranahalli, Periyapattana, Mysuru-571187
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="core-skill-card-bg">
+        <!-- <h2>Thank you</h2> -->
+        <p>
+          <!-- Dear HR / Hiring Manager, -->
+          Dear Colleague,
+          <br /><br /><br />
+          Thank your for your time, and i hope this portfolio provides clear
+          insight into my experience, responsibilities, dedication and
+          capabilities. If you're looking for additional information, you can
+          reach out and i would be happy to connect and help each other. I look
+          forward to the opportunity to contribute my skills and experience.
+        </p>
+        <h2 style="text-align: center; padding: 20px 0">Thank you</h2>
+        <p style="text-align: right">Deepu Gowda</p>
+      </section>
+    </main>
+
+    <footer>
+      <div id="contact-info">
+        <div>
+          📞 +91-9004290064 | ✉️ deepukanagal@gmail.com |
+          <a
+            href="https://www.linkedin.com/in/deepu-gowda-88a59763/"
+            target="_blank"
+            style="color: white"
+            >linkedin</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleDarkMode() {
+        const currentTheme =
+          document.documentElement.getAttribute("data-theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          currentTheme === "dark" ? "light" : "dark"
+        );
+      }
+
+      function toggleSidebar() {
+        const sidebar = document.getElementById("sidebar");
+        sidebar.classList.toggle("open");
+      }
+
+      // Home Button
+      function reloadPage() {
+        // Reload the page and scroll to the top
+        window.location.reload();
+        window.scrollTo(0, 0); // Scroll to the top of the page
+      }
+      // Add event listener to the home button
+      document
+        .querySelector(".home-button")
+        .addEventListener("click", reloadPage);
+    </script>
+
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- smooth scrolling -->
+    <script>
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

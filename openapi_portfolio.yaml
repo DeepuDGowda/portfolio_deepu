@@ -1,0 +1,216 @@
+openapi: 3.0.0
+info:
+  title: Transaction Management API
+  version: 1.0.0
+  description: API documentation for managing financial transactions in a SaaS-based fintech product.
+  contact:
+    name: Developer Support
+    email: support@fintechsaas.com
+
+paths:
+  /transactions:
+    get:
+      summary: Retrieve a list of all transactions
+      description: Fetches a list of all transactions with pagination.
+      operationId: getTransactions
+      responses:
+        '200':
+          description: A list of transactions.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    transactionId:
+                      type: string
+                      example: T12345
+                    amount:
+                      type: number
+                      format: float
+                      example: 500.75
+                    status:
+                      type: string
+                      example: completed
+                    date:
+                      type: string
+                      format: date
+                      example: 2021-08-19
+    post:
+      summary: Create a new transaction
+      description: Initiates a new transaction in the system.
+      operationId: createTransaction
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - amount
+                - currency
+                - type
+              properties:
+                amount:
+                  type: number
+                  format: float
+                  example: 500.75
+                currency:
+                  type: string
+                  example: USD
+                type:
+                  type: string
+                  enum:
+                    - debit
+                    - credit
+                  example: debit
+                description:
+                  type: string
+                  example: "Payment for services"
+      responses:
+        '201':
+          description: Transaction successfully created.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transactionId:
+                    type: string
+                    example: T12345
+                  amount:
+                    type: number
+                    format: float
+                    example: 500.75
+                  status:
+                    type: string
+                    example: pending
+
+  /transactions/{transactionId}:
+    get:
+      summary: Retrieve a specific transaction
+      description: Fetches details of a specific transaction by its ID.
+      operationId: getTransactionById
+      parameters:
+        - name: transactionId
+          in: path
+          required: true
+          description: The ID of the transaction to retrieve.
+          schema:
+            type: string
+            example: T12345
+      responses:
+        '200':
+          description: The requested transaction details.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transactionId:
+                    type: string
+                    example: T12345
+                  amount:
+                    type: number
+                    format: float
+                    example: 500.75
+                  status:
+                    type: string
+                    example: completed
+                  date:
+                    type: string
+                    format: date
+                    example: 2021-08-19
+
+    put:
+      summary: Update an existing transaction
+      description: Updates the details of a specific transaction.
+      operationId: updateTransaction
+      parameters:
+        - name: transactionId
+          in: path
+          required: true
+          description: The ID of the transaction to update.
+          schema:
+            type: string
+            example: T12345
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                status:
+                  type: string
+                  enum:
+                    - completed
+                    - pending
+                    - failed
+                  example: completed
+                description:
+                  type: string
+                  example: "Payment completed successfully."
+      responses:
+        '200':
+          description: The updated transaction details.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transactionId:
+                    type: string
+                    example: T12345
+                  status:
+                    type: string
+                    example: completed
+                  description:
+                    type: string
+                    example: "Payment completed successfully."
+                  date:
+                    type: string
+                    format: date
+                    example: 2021-08-19
+
+    delete:
+      summary: Delete a specific transaction
+      description: Deletes a specific transaction by its ID.
+      operationId: deleteTransaction
+      parameters:
+        - name: transactionId
+          in: path
+          required: true
+          description: The ID of the transaction to delete.
+          schema:
+            type: string
+            example: T12345
+      responses:
+        '204':
+          description: Transaction successfully deleted.
+        '404':
+          description: Transaction not found.
+
+  /transactions/{transactionId}/status:
+    patch:
+      summary: Update the status of a transaction
+      description: Partially updates the statu
+      responses:
+        '200':
+          description: Status updated successfully.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transactionId:
+                    type: string
+                    example: T12345
+                  status:
+                    type: string
+                    example: completed
+        '400':
+          description: Invalid request.
+        '404':
+          description: Transaction not found.
